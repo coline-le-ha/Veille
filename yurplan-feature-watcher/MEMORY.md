@@ -1,0 +1,3 @@
+- [Sources Yurplan](reference_yurplan-sources.md) — URLs clés (blog/Nouveautés, aide, intégrations) et fiabilité d'accès
+- [Baseline produit Yurplan](project_yurplan-baseline.md) — fonctionnalités existantes connues, pour distinguer le vraiment nouveau
+- [Releases 2026 connues](project_yurplan-releases-2026.md) — chronologie des nouveautés datées repérées en 2026

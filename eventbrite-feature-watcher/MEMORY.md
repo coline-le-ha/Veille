@@ -1,0 +1,3 @@
+- [Sources Eventbrite](reference_eventbrite_sources.md) — URLs des pages produit/blog/changelog et leur fiabilité observée
+- [Contexte produit Eventbrite](project_eventbrite_landscape.md) — acquisition Bending Spoons, piliers, cadence des updates
+- [Profil utilisateur Coline](user_coline.md) — analyste veille concurrentielle HelloAsso, rapports en français
